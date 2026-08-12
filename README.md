@@ -58,4 +58,7 @@ Blöcke in Algo feld einzeln bennen --> für GUI?
 -  lokale Kopie updaten
 -  committen und pushen 
 
-
+## How to build and run:
+1. Make the build script executable (Linux/macOS): `chmod +x compile.sh`
+2. Run the script: `./compile.sh`
+3. Start the game: `java -jar dist/Blockblast.jar`
